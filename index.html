@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Megha Patil — Portfolio</title>
+  <meta name="description" content="Portfolio of Megha Patil, Computer Science Engineering student at PESITM, aspiring software developer." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Remix Icons (open-source icon set) -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== PARTICLES BACKGROUND ===== -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">MP</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary nav-hire">Hire Me</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== MOBILE DRAWER ===== -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="drawer" id="drawer">
+    <button class="drawer-close" id="drawer-close" aria-label="Close menu"><i class="ri-close-line"></i></button>
+    <ul class="drawer-links">
+      <li><a href="#about" class="drawer-link">About</a></li>
+      <li><a href="#skills" class="drawer-link">Skills</a></li>
+      <li><a href="#projects" class="drawer-link">Projects</a></li>
+      <li><a href="#education" class="drawer-link">Education</a></li>
+      <li><a href="#achievements" class="drawer-link">Achievements</a></li>
+      <li><a href="#contact" class="drawer-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-primary drawer-hire">Hire Me</a>
+  </aside>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="grid-overlay"></div>
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+      </div>
+
+      <div class="hero-content">
+
+        <!-- Left: text -->
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Open to Internships &amp; Fresher Roles
+          </div>
+
+          <h1 class="hero-name">Hi, I'm <span class="gradient-text">Megha Patil</span></h1>
+
+          <div class="hero-typewriter">
+            <span id="typewriter"></span><span class="cursor">|</span>
+          </div>
+
+          <p class="hero-bio">
+            Computer Science Engineering student at PESITM, Shivamogga, with a 9.0 CGPA.
+            I enjoy solving real-world problems with clean code and exploring how AI can make software smarter.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="ri-code-s-slash-line"></i> View My Projects
+            </a>
+            <a href="https://drive.google.com/uc?export=download&id=1zBMQ-7lEJYPEsFpHtaQrfgka9cZzHpL3" target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="ri-download-line"></i> Download Resume
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="mailto:meghampatil41@gmail.com" aria-label="Email" class="social-icon"><i class="ri-mail-line"></i></a>
+            <a href="https://linkedin.com/in/megha-patil-a1310438" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon"><i class="ri-linkedin-line"></i></a>
+            <a href="https://github.com/meghampatil41" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon"><i class="ri-github-line"></i></a>
+          </div>
+        </div>
+
+        <!-- Right: profile photo -->
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo-ring hero-photo-ring--2"></div>
+          <img
+            src="profile photo.jpeg"
+            alt="Megha Patil"
+            class="hero-photo"
+          />
+        </div>
+
+      </div>
+
+      <a href="#about" class="scroll-arrow" aria-label="Scroll down">
+        <i class="ri-arrow-down-line"></i>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-label">Who I Am</div>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+
+        <div class="about-grid">
+          <div class="about-avatar-wrap reveal">
+            <div class="avatar-card">
+              <img src="profile photo.jpeg" alt="Megha Patil" class="avatar-photo" />
+              <div class="avatar-ring ring-1"></div>
+              <div class="avatar-ring ring-2"></div>
+            </div>
+            <div class="about-quick-stats">
+              <div class="stat-pill"><span class="stat-value">9.0</span><span class="stat-label">CGPA</span></div>
+              <div class="stat-pill"><span class="stat-value">2</span><span class="stat-label">Projects</span></div>
+              <div class="stat-pill"><span class="stat-value">2</span><span class="stat-label">Hackathons</span></div>
+            </div>
+          </div>
+
+          <div class="about-text reveal">
+            <p>
+              I'm a first-year Computer Science Engineering student at
+              <strong>PES Institute of Technology and Management (PESITM)</strong>,
+              affiliated with Visvesvaraya Technological University (VTU), graduating in 2029.
+            </p>
+            <p>
+              My interest lies at the intersection of <strong>software development</strong> and
+              <strong>AI-powered applications</strong>. I'm currently building strong foundations
+              in C, Python, and core CS concepts — and actively learning Java and
+              Object-Oriented Programming.
+            </p>
+            <p>
+              Outside lectures, I participate in hackathons to apply classroom knowledge to
+              real problems. I enjoy the challenge of designing systems that actually help people —
+              whether it's routing help requests or building data platforms for land governance.
+            </p>
+
+            <div class="about-tags">
+              <span class="tag">Problem Solving</span>
+              <span class="tag">AI Applications</span>
+              <span class="tag">Open Source</span>
+              <span class="tag">Hackathons</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-label">What I Know</div>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+
+        <div class="skills-grid">
+
+          <!-- Languages -->
+          <div class="skill-category reveal">
+            <h3 class="category-title"><i class="ri-code-line"></i> Programming Languages</h3>
+            <div class="skill-cards">
+              <div class="skill-card">
+                <div class="skill-icon skill-c">C</div>
+                <span class="skill-name">C</span>
+                <span class="level-pill proficient">Proficient</span>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon skill-py"><i class="ri-python-line"></i></div>
+                <span class="skill-name">Python</span>
+                <span class="level-pill proficient">Proficient</span>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon skill-java">J</div>
+                <span class="skill-name">Java</span>
+                <span class="level-pill learning">Learning</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CS Fundamentals -->
+          <div class="skill-category reveal">
+            <h3 class="category-title"><i class="ri-node-tree"></i> CS Fundamentals</h3>
+            <div class="skill-cards">
+              <div class="skill-card">
+                <div class="skill-icon skill-ds"><i class="ri-flow-chart"></i></div>
+                <span class="skill-name">Data Structures</span>
+                <span class="level-pill foundational">Foundational</span>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon skill-algo"><i class="ri-git-branch-line"></i></div>
+                <span class="skill-name">Algorithms</span>
+                <span class="level-pill foundational">Foundational</span>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon skill-oop"><i class="ri-shapes-line"></i></div>
+                <span class="skill-name">OOP</span>
+                <span class="level-pill learning">Learning</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Developer Tools -->
+          <div class="skill-category reveal">
+            <h3 class="category-title"><i class="ri-tools-line"></i> Developer Tools</h3>
+            <div class="skill-cards">
+              <div class="skill-card">
+                <div class="skill-icon skill-git"><i class="ri-git-merge-line"></i></div>
+                <span class="skill-name">Git</span>
+                <span class="level-pill proficient">Proficient</span>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon skill-gh"><i class="ri-github-line"></i></div>
+                <span class="skill-name">GitHub</span>
+                <span class="level-pill proficient">Proficient</span>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon skill-vsc"><i class="ri-terminal-box-line"></i></div>
+                <span class="skill-name">VS Code</span>
+                <span class="level-pill proficient">Proficient</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI Tools -->
+          <div class="skill-category reveal">
+            <h3 class="category-title"><i class="ri-robot-line"></i> AI Tools</h3>
+            <div class="skill-cards">
+              <div class="skill-card">
+                <div class="skill-icon skill-gemini"><i class="ri-sparkling-line"></i></div>
+                <span class="skill-name">Gemini</span>
+                <span class="level-pill proficient">Proficient</span>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon skill-gpt"><i class="ri-openai-line"></i></div>
+                <span class="skill-name">ChatGPT</span>
+                <span class="level-pill proficient">Proficient</span>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon skill-claude"><i class="ri-robot-2-line"></i></div>
+                <span class="skill-name">Claude</span>
+                <span class="level-pill proficient">Proficient</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Legend -->
+        <div class="skill-legend reveal">
+          <span class="legend-item"><span class="level-pill proficient">Proficient</span> Comfortable using independently</span>
+          <span class="legend-item"><span class="level-pill foundational">Foundational</span> Good understanding, building on it</span>
+          <span class="legend-item"><span class="level-pill learning">Learning</span> Actively in progress</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-label">What I've Built</div>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-card-top">
+              <div class="project-number">01</div>
+              <div class="project-links">
+                <a href="https://github.com/meghampatil41" target="_blank" rel="noopener" class="project-icon-link" aria-label="GitHub">
+                  <i class="ri-github-line"></i>
+                </a>
+                <!-- Add live demo link when available -->
+              </div>
+            </div>
+            <h3 class="project-title">Local Help Request Router</h3>
+            <p class="project-desc">
+              A routing system that takes user-submitted problem descriptions, identifies the right
+              department or service, and delivers a mapped response with clear next steps.
+              Designed to reduce friction for citizens navigating local services.
+            </p>
+            <ul class="project-highlights">
+              <li>Analysed natural-language problem inputs to map them to appropriate services</li>
+              <li>Planned the full routing workflow with service-to-category mapping</li>
+              <li>Used AI assistants to explore solution design and iterate on improvements</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">AI-Assisted</span>
+              <span class="project-tag">GitHub</span>
+              <span class="project-tag">VS Code</span>
+            </div>
+            <div class="project-year">2026</div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card project-card--featured reveal">
+            <div class="project-card-top">
+              <div class="project-number">02</div>
+              <div class="project-meta-badges">
+                <span class="meta-badge hackathon"><i class="ri-trophy-line"></i> SIH 2026</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/meghampatil41" target="_blank" rel="noopener" class="project-icon-link" aria-label="GitHub">
+                  <i class="ri-github-line"></i>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">National Digital Platform for Land Governance</h3>
+            <p class="project-desc">
+              A unified research and policy platform proposed for Smart India Hackathon 2026 (SIH26019).
+              Designed to consolidate land records, GIS/spatial data, research, and policy documents
+              into one evidence-based governance tool.
+            </p>
+            <ul class="project-highlights">
+              <li>Proposed AI-powered semantic search and RAG-based document retrieval</li>
+              <li>Designed spatial and trend analysis modules over GIS data</li>
+              <li>Outlined policy-generation simulation and role-based access control (RBAC)</li>
+              <li>Team Byte Brain — Smart Automation (Software) category</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">AI / RAG</span>
+              <span class="project-tag">GIS</span>
+              <span class="project-tag">Spatial Analysis</span>
+              <span class="project-tag">RBAC</span>
+              <span class="project-tag">System Design</span>
+            </div>
+            <div class="project-year">2026</div>
+          </article>
+
+          <!-- Placeholder: Next project -->
+          <article class="project-card project-card--placeholder reveal">
+            <div class="placeholder-icon"><i class="ri-add-circle-line"></i></div>
+            <h3 class="project-title">Next Project</h3>
+            <p class="project-desc">
+              Currently exploring ideas. This space is reserved for my next build —
+              something involving Python, AI, or a full-stack web application.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Coming Soon</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section-label">Academic Background</div>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-degree">B.E. — Computer Science and Engineering</h3>
+                  <p class="timeline-college">PES Institute of Technology and Management (PESITM)</p>
+                  <p class="timeline-university">Visvesvaraya Technological University (VTU)</p>
+                </div>
+                <div class="timeline-right">
+                  <span class="cgpa-badge">CGPA 9.0/10</span>
+                  <span class="timeline-year">2025 — 2029</span>
+                  <span class="status-badge">Pursuing</span>
+                </div>
+              </div>
+              <div class="timeline-highlights">
+                <span class="highlight-pill"><i class="ri-map-pin-2-line"></i> Shivamogga, Karnataka</span>
+                <span class="highlight-pill"><i class="ri-medal-line"></i> Academic Excellence</span>
+                <span class="highlight-pill"><i class="ri-trophy-line"></i> Hackathon Participant</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <div class="section-label">Recognition</div>
+        <h2 class="section-title">Achievements &amp; <span class="gradient-text">Participation</span></h2>
+
+        <div class="achievements-grid">
+
+          <div class="achievement-card reveal">
+            <div class="achievement-icon achievement-icon--gold">
+              <i class="ri-trophy-line"></i>
+            </div>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Smart India Hackathon 2026</h3>
+              <p class="achievement-org">Government of India</p>
+              <p class="achievement-desc">
+                Participated in SIH 2026 under Problem Statement SIH26019 (Smart Automation — Software)
+                as part of <strong>Team Byte Brain</strong>. Proposed a national digital platform for
+                evidence-based land governance.
+              </p>
+              <span class="achievement-year">2026</span>
+            </div>
+          </div>
+
+          <div class="achievement-card reveal">
+            <div class="achievement-icon achievement-icon--blue">
+              <i class="ri-award-line"></i>
+            </div>
+            <div class="achievement-content">
+              <h3 class="achievement-title">ASTRIX 2026 — The Buildverse (Season 1)</h3>
+              <p class="achievement-org">PESITM — ASTRA Club &amp; IIC</p>
+              <p class="achievement-desc">
+                Earned a Certificate of Participation in a two-day innovation challenge hosted by
+                the CSE (Data Science) department, ASTRA Club, and the Institution's Innovation Council
+                at PESITM, Shivamogga.
+              </p>
+              <span class="achievement-year">May 2–3, 2026</span>
+            </div>
+          </div>
+
+          <div class="achievement-card reveal">
+            <div class="achievement-icon achievement-icon--violet">
+              <i class="ri-graduation-cap-line"></i>
+            </div>
+            <div class="achievement-content">
+              <h3 class="achievement-title">Academic Excellence</h3>
+              <p class="achievement-org">PESITM / VTU</p>
+              <p class="achievement-desc">
+                Consistently maintained a <strong>9.0/10 CGPA</strong> in
+                B.E. Computer Science and Engineering across the academic year.
+              </p>
+              <span class="achievement-year">2025 — Present</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-label">Let's Connect</div>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="contact-subtitle">
+          I'm open to internship opportunities, collaborative projects, and conversations about
+          software development. Feel free to reach out through any of the channels below.
+        </p>
+
+        <div class="contact-cards">
+
+          <a href="mailto:meghampatil41@gmail.com" class="contact-card reveal">
+            <div class="contact-card-icon contact-icon--email">
+              <i class="ri-mail-send-line"></i>
+            </div>
+            <h3 class="contact-card-title">Email</h3>
+            <p class="contact-card-value">meghampatil41@gmail.com</p>
+            <span class="contact-card-cta">Send an email <i class="ri-arrow-right-line"></i></span>
+          </a>
+
+          <a href="https://linkedin.com/in/megha-patil-a1310438" target="_blank" rel="noopener" class="contact-card reveal">
+            <div class="contact-card-icon contact-icon--linkedin">
+              <i class="ri-linkedin-box-fill"></i>
+            </div>
+            <h3 class="contact-card-title">LinkedIn</h3>
+            <p class="contact-card-value">megha-patil-a1310438</p>
+            <span class="contact-card-cta">View profile <i class="ri-arrow-right-line"></i></span>
+          </a>
+
+          <a href="https://github.com/meghampatil41" target="_blank" rel="noopener" class="contact-card reveal">
+            <div class="contact-card-icon contact-icon--github">
+              <i class="ri-github-fill"></i>
+            </div>
+            <h3 class="contact-card-title">GitHub</h3>
+            <p class="contact-card-value">meghampatil41</p>
+            <span class="contact-card-cta">View repos <i class="ri-arrow-right-line"></i></span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">MP</span>
+      <p class="footer-copy">© 2026 Megha Patil. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="mailto:meghampatil41@gmail.com" aria-label="Email" class="social-icon"><i class="ri-mail-line"></i></a>
+        <a href="https://linkedin.com/in/megha-patil-a1310438" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon"><i class="ri-linkedin-line"></i></a>
+        <a href="https://github.com/meghampatil41" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon"><i class="ri-github-line"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
